@@ -60,6 +60,8 @@
   />
 </p>
 
+[![@gabrielmribeiro9235's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=gabrielmribeiro9235&theme=0)](https://git-wrapped.com/2026/gabrielmribeiro9235)
+
 <br>
 
 ## 📫 Contato
