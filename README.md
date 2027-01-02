@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Gabriel 👋</h1>
+<h1 align="center">Gabriel Melo Ribeiro</h1>
 <h2 align="center">Estudante de Análise e Desenvolvimento de Sistemas no IFSP - São Carlos</h2>
 <h3 align="center">Desenvolvedor Front-end em <a href="https://github.com/pet-ads" target="_blank">PET-ADS</a></h3>
 
